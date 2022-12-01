@@ -1,3 +1,4 @@
+- [**_Introducción_**](Introducción)
 <details>
   <summary>Linux</summary>
 
@@ -9,11 +10,11 @@
 </details>
 
 <details>
-  <summary><a href="https://github.com/dbranco/dbranco/wiki/Git">GIT</a></summary>
+  <summary><a href="Git">GIT</a></summary>
 
   <details>
   <summary>Github</summary>
 
-  - [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+  - [**_Dependent Issues Action_**](Dependent-Issues)
   </details>
 </details>
