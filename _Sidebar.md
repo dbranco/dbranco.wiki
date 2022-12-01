@@ -1,16 +1,9 @@
 <details>
-  <summary>Click me</summary>
-  
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
+  <summary><a href="https://github.com/dbranco/dbranco/wiki/Git">GIT</a></summary>
 
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+  <details>
+    <summary>Github</summary>
+
+    # [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+  <details>
 </details>
