@@ -2,9 +2,9 @@
   <summary><a href="https://github.com/dbranco/dbranco/wiki/Git">GIT</a></summary>
 
   <details>
-    <summary>Github</summary>
+  <summary>Github</summary>
 
-    - [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+  - [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
   </details>
 
 </details>
