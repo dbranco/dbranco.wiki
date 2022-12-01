@@ -4,7 +4,12 @@
   <details>
     <summary>Github</summary>
 
-    1. [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+    ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+  1. [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
 
   </details>
 
