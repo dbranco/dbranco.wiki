@@ -40,17 +40,13 @@
          <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/dbranco/dbranco/wiki/Git/_toc">
          </include-fragment>
 
-  <ul class="m-0 p-0 list-style-none" data-filterable-for="wiki-pages-filter" data-filterable-type="substring" data-pjax="">
-    <li class="Box-row px-2 py-2">
-        <details class="details-reset">
-          <summary>
-              <a class="flex-1 py-1 text-bold" href="/Dependent-Issues">Dependent Issues</a>
-          </summary>
-          <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/dbranco/dbranco/wiki/Dependent-Issues/_toc">
-          </include-fragment>
-        </details>
-    </li>
-  </ul>
+  <details class="Box-row px-2 py-2 details-reset">
+    <summary>
+        <a class="flex-1 py-1 text-bold" href="/Dependent-Issues">Dependent Issues</a>
+    </summary>
+    <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/dbranco/dbranco/wiki/Dependent-Issues/_toc">
+    </include-fragment>
+  </details>
       </details>
    </li>
    <li class="Box-row px-2 py-2">
