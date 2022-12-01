@@ -1,0 +1,1 @@
+Trucos o cosas que acostumbro a usar en git
