@@ -4,7 +4,8 @@
   <details>
     <summary>Github</summary>
 
-    - [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+    1. [**_Dependent Issues Action_**](https://github.com/dbranco/dbranco/wiki/Dependent-Issues)
+
   </details>
 
 </details>
