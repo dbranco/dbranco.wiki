@@ -8,9 +8,10 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Technology:Git.md",
-      "Technology:Git:Github:Dependent-Issues.md",
-      "Technology:Linux:ZSH.md"
+      "Tecnología:Git.md",
+      "Tecnología:Git:Github:Dependent-Issues.md",
+      "Tecnología:Linux:ZSH.md",
+      "Tecnología:Linux:ZSH:OMZ.md"
     ]
   },
   "separator": ":",
